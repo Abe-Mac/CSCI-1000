@@ -1,0 +1,17 @@
+# Ask for age
+age = int(input("Enter your age: "))
+
+# Boolean conditions using comparison operators
+is_child = age < 13
+is_teen = age >= 13 and age <= 17
+is_adult = age >= 18
+
+# Flow control with if/elif/else
+if is_child:
+    print("You are a child.")
+elif is_teen:
+    print("You are a teenager.")
+elif is_adult:
+    print("You are an adult.")
+else:
+    print("Invalid age.")
